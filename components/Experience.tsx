@@ -60,7 +60,7 @@ export function Experience() {
 
             <Reveal delay={0.3} className="mt-10 rounded-2xl bg-navy p-6 text-white">
               <p className="text-sm leading-relaxed text-white/75">
-                Recognized for campaign craft and stakeholder clarity — always optimizing for
+                Recognize for campaign craft and stakeholder clarity — always optimizing for
                 outcomes, not activity.
               </p>
               <a
